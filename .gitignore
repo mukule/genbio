@@ -130,3 +130,6 @@ _modules/*
 #-------------------------
 public/uploads/
 public/assets/uploads/
+
+# Server-specific: production's top-level .htaccess routes public_html -> public/
+/.htaccess
