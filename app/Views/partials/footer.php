@@ -6,20 +6,20 @@
                 <!-- Location -->
                 <div class="col-md-4">
                     <h6 class="fw-bold">Location</h6>
-                    <p class="mb-0">KenGen Pension Plaza II, Kolobot Road, Parklands</p>
+                    <p class="mb-0">10D, Sifa Towers, Lenana/Cotton Avenue Junction, Nairobi</p>
                 </div>
 
                 <!-- Address -->
                 <div class="col-md-4">
-                    <h6 class="fw-bold">Address</h6>
-                    <p class="mb-0">P.o. Box 47936, 00100 Nairobi</p>
+                    <h6 class="fw-bold">Email</h6>
+                    <p class="mb-0">genbio@genbioconsortium.africa</p>
                 </div>
 
                 <!-- Contacts -->
                 <div class="col-md-4">
                     <h6 class="fw-bold">Contacts</h6>
-                    <p class="mb-0">+254 203666000</p>
-                    <p class="mb-0">+254 711036000 / +254 732116000</p>
+                   
+                    <p class="mb-0">+254 719 283 353</p>
                 </div>
             </div>
         </div>

@@ -11,6 +11,7 @@
     <!-- Main Styles -->
     <link href="<?= base_url('css/styles.css') ?>" rel="stylesheet" />
     <link href="<?= base_url('css/main.css') ?>" rel="stylesheet" />
+   <link rel="shortcut icon" href="<?= base_url('favicon.ico'); ?>" type="image/x-icon">
 
     <!-- Icons -->
     <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>

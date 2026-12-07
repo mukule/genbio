@@ -211,11 +211,11 @@ class EventMembershipController extends BaseController
     $quantity = (int) $membership['quantity'];
     $amount   = $ticketModel->getEffectivePrice($ticket);
     $total    = $amount * $quantity;
-    $total    = 1;
+    //$total    = 1;
 
 
-    // $currency = $event['currency'] ?? 'KES';
-    $currency = 'KES'; // hardcoded for now to avoid config issues
+    $currency = $event['currency'] ?? 'KES';
+   // $currency = 'KES'; // hardcoded for now to avoid config issues
 
     // =========================
     // CHECK EXISTING PAYMENT
@@ -532,7 +532,7 @@ public function sendTicket($membershipId)
 
     $sent = send_email(
         $user['email'],
-        "🎟 Your Event Ticket - " . $event['title'],
+        " Your Event Ticket - " . $event['title'],
         $message,
         null,
         null,
